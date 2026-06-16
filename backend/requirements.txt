@@ -1,0 +1,36 @@
+# =============================================================
+# requirements.txt
+# Compatible Python 3.13
+# =============================================================
+
+# API REST
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# Validation des données — versions compatibles Python 3.13
+pydantic==2.10.0
+pydantic-settings==2.6.0
+email-validator==2.2.0
+
+# Base de données
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# Authentification JWT
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.12
+
+# Variables d'environnement
+python-dotenv==1.0.1
+
+# IA (sera utilisé avec le vrai modèle)
+torch==2.6.0
+transformers==4.47.0
+numpy==2.2.0
+
+# Tests
+pytest==8.3.0
+httpx==0.28.0
+pytest-asyncio==0.24.0
